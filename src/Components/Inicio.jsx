@@ -14,7 +14,7 @@ const UNITS = [
     topics: ["Greetings", "Names", "Spelling and numbers", "Countries", "Introductions"],
     c: "#2F4BFF",
     l: "#E6EAFF",
-    Component: lazy(() => import("./Unidad1.jsx")),
+    Component: lazy(() => import("./Unidades/Unidad1.jsx")),
   },
   {
     id: "unidad-2",
@@ -24,7 +24,17 @@ const UNITS = [
     topics: ["Objects", "El / la", "Plurals", "Este / ese", "Where things are"],
     c: "#0B7A75",
     l: "#DDF3F1",
-    Component: lazy(() => import("./Unidad2.jsx")),
+    Component: lazy(() => import("./Unidades/Unidad2.jsx")),
+  },
+  {
+    id: "unidad-3",
+    n: 3,
+    es: "¿De dónde eres?",
+    en: "Where are you from?",
+    topics: ["Countries", "Nationalities", "Numbers and ages", "Describing people", "Origins"],
+    c: "#C25D2B",
+    l: "#FCE8DE",
+    Component: lazy(() => import("./Unidades/Unidad3.jsx")),
   },
 ];
 
@@ -38,7 +48,18 @@ const TASKS = [
     goes: "Practice for units 1 and 2",
     c: "#7A68F0",
     l: "#E9E5FF",
-    Component: lazy(() => import("./Tarea1.jsx")),
+    Component: lazy(() => import("./Tareas/Tarea1.jsx")),
+  },
+  {
+    id: "tarea-2",
+    n: 2,
+    es: "¿Qué es esto?",
+    en: "Workbook · 37 activities",
+    topics: ["Objects", "Articles", "Plurals", "This and that", "Questions", "Locations", "Pronunciation"],
+    goes: "Practice for unit 2",
+    c: "#0B7A75",
+    l: "#DDF3F1",
+    Component: lazy(() => import("./Tareas/Tarea2.jsx")),
   },
 ];
 
