@@ -36,6 +36,16 @@ const UNITS = [
     l: "#FCE8DE",
     Component: lazy(() => import("./Unidades/Unidad3.jsx")),
   },
+  {
+    id: "unidad-4",
+    n: 4,
+    es: "¿Qué llevas puesto?",
+    en: "Clothes, colors and weather",
+    topics: ["Clothes", "Colors", "Possessives", "Weather", "Seasons"],
+    c: "#B5179E",
+    l: "#FBE6F7",
+    Component: lazy(() => import("./Unidades/Unidad4.jsx")),
+  },
 ];
 
 const TASKS = [
